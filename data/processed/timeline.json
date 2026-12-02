@@ -1,6 +1,28 @@
 {
   "changes": [
     {
+      "added_count": 64,
+      "company_name": "X",
+      "company_slug": "x",
+      "date": "2026-12-02",
+      "from_date": "2026-11-30",
+      "id": "x-privacy_policy-xai-2026-11-30-2026-12-02",
+      "modified_count": 5,
+      "policy_kind": "privacy_policy",
+      "policy_label": "xAI (Grok) Privacy Policy",
+      "removed_count": 0,
+      "score": 10,
+      "source_type": "policy",
+      "tags": [
+        "ai-training-expansion",
+        "third-party-sharing",
+        "regional-carveout",
+        "minors"
+      ],
+      "to_date": "2026-12-02",
+      "url": "https://x.ai/legal/privacy-policy"
+    },
+    {
       "added_count": 5,
       "company_name": "Discord",
       "company_slug": "discord",
@@ -4637,6 +4659,6 @@
       "url": "https://www.anthropic.com/legal/consumer-terms"
     }
   ],
-  "generated_at": "2026-11-30T18:20:51.257459+00:00",
+  "generated_at": "2026-12-02T01:15:58.569122+00:00",
   "threshold": 4
 }

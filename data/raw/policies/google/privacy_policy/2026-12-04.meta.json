@@ -1,0 +1,15 @@
+{
+  "byte_length": 641657,
+  "company_slug": "google",
+  "content_type": "text/html; charset=utf-8",
+  "fetched_at": "2026-12-04T14:12:00.040711+00:00",
+  "http_status": 200,
+  "policy_kind": "privacy_policy",
+  "policy_label": "Google Privacy Policy",
+  "policy_region": null,
+  "sha256": "3d0b1864ce9d533558633715eba0a3142d96e8250ab90571cf61e827b509a45f",
+  "snapshot_date": "2026-12-04",
+  "source": "live",
+  "text_length": 64007,
+  "url": "https://policies.google.com/privacy"
+}

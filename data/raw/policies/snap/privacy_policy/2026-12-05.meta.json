@@ -1,0 +1,15 @@
+{
+  "byte_length": 526614,
+  "company_slug": "snap",
+  "content_type": "text/html; charset=utf-8",
+  "fetched_at": "2026-12-05T15:02:13.733877+00:00",
+  "http_status": 200,
+  "policy_kind": "privacy_policy",
+  "policy_label": "Snap Privacy Policy",
+  "policy_region": null,
+  "sha256": "022104230b92c9221127a160c834b2573f0ea43638ba2bea6b05712b6ac0acd3",
+  "snapshot_date": "2026-12-05",
+  "source": "live",
+  "text_length": 32881,
+  "url": "https://values.snap.com/privacy/privacy-policy"
+}

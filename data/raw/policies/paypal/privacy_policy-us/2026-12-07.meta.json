@@ -1,0 +1,15 @@
+{
+  "byte_length": 1700910,
+  "company_slug": "paypal",
+  "content_type": "text/html; charset=utf-8",
+  "fetched_at": "2026-12-07T18:10:04.385283+00:00",
+  "http_status": 200,
+  "policy_kind": "privacy_policy",
+  "policy_label": "PayPal Privacy Statement (US)",
+  "policy_region": "US",
+  "sha256": "39fa16a8a0e09aa2cf461a11efe58a9d1e1f1532b06a0be5b63b7139fb0f6006",
+  "snapshot_date": "2026-12-07",
+  "source": "live",
+  "text_length": 44190,
+  "url": "https://www.paypal.com/us/legalhub/privacy-full"
+}

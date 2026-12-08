@@ -1,0 +1,15 @@
+{
+  "byte_length": 196727,
+  "company_slug": "spotify",
+  "content_type": "text/html; charset=utf-8",
+  "fetched_at": "2026-12-08T17:32:39.072575+00:00",
+  "http_status": 200,
+  "policy_kind": "privacy_policy",
+  "policy_label": "Spotify Privacy Policy",
+  "policy_region": "US",
+  "sha256": "2b120059e1bc61bd4b3e9cdd23cbb7f42a4c40dbb5f4df44295ff4e138b284b0",
+  "snapshot_date": "2026-12-08",
+  "source": "live",
+  "text_length": 32485,
+  "url": "https://www.spotify.com/us/legal/privacy-policy/"
+}

@@ -1,6 +1,23 @@
 {
   "changes": [
     {
+      "added_count": 0,
+      "company_name": "OpenAI",
+      "company_slug": "openai",
+      "date": "2026-12-09",
+      "from_date": "2026-12-08",
+      "id": "openai-terms_of_service-2026-12-08-2026-12-09",
+      "modified_count": 1,
+      "policy_kind": "terms_of_service",
+      "policy_label": "OpenAI Terms of Use",
+      "removed_count": 0,
+      "score": 3,
+      "source_type": "policy",
+      "tags": [],
+      "to_date": "2026-12-09",
+      "url": "https://openai.com/policies/row-terms-of-use/"
+    },
+    {
       "added_count": 12,
       "company_name": "Uber",
       "company_slug": "uber",
@@ -5671,5 +5688,5 @@
       "url": "https://www.anthropic.com/legal/consumer-terms"
     }
   ],
-  "generated_at": "2026-12-08T17:50:53.286411+00:00"
+  "generated_at": "2026-12-09T20:10:57.606755+00:00"
 }

@@ -1,0 +1,30 @@
+{
+  "added_paragraphs": [],
+  "company_name": "OpenAI",
+  "company_slug": "openai",
+  "date": "2026-12-09",
+  "from_date": "2026-12-08",
+  "id": "openai-terms_of_service-2026-12-08-2026-12-09",
+  "llm_summary": null,
+  "modified_paragraphs": [
+    {
+      "after": "Our use of content. We may use Content to provide, maintain, develop, and improve our Services, comply with applicable law, enforce our terms and policies, and keep our Services safe. If you\u2019re using ChatGPT through Apple's integrations, see this Help Center article(opens in a new window) for how we handle your Content.",
+      "before": "Our use of content. We may use Content to provide, maintain, develop, and improve our Services, comply with applicable law, enforce our terms and policies, and keep our Services safe. If you're using ChatGPT through Apple's integrations, see this Help Center article(opens in a new window) for how we handle your Content."
+    }
+  ],
+  "policy_kind": "terms_of_service",
+  "policy_label": "OpenAI Terms of Use",
+  "removed_paragraphs": [],
+  "score": 3,
+  "score_breakdown": {
+    "add_only": 0,
+    "content": 3,
+    "heading_keyword": 0,
+    "tags": 0,
+    "total": 3
+  },
+  "source_type": "policy",
+  "tags": [],
+  "to_date": "2026-12-09",
+  "url": "https://openai.com/policies/row-terms-of-use/"
+}

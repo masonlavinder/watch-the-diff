@@ -1,0 +1,15 @@
+{
+  "byte_length": 349058,
+  "company_slug": "microsoft",
+  "content_type": "text/html; charset=utf-8",
+  "fetched_at": "2026-12-09T19:50:49.012018+00:00",
+  "http_status": 200,
+  "policy_kind": "privacy_policy",
+  "policy_label": "Microsoft Privacy Statement",
+  "policy_region": null,
+  "sha256": "37755e60ccdedb22c81f06d4c722efff3d5f3778a7e147b4491f6a8664efd963",
+  "snapshot_date": "2026-12-09",
+  "source": "live",
+  "text_length": 208673,
+  "url": "https://privacy.microsoft.com/en-us/privacystatement"
+}

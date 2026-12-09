@@ -1,0 +1,15 @@
+{
+  "byte_length": 597605,
+  "company_slug": "reddit",
+  "content_type": "text/html; charset=UTF-8",
+  "fetched_at": "2026-12-09T19:50:57.598781+00:00",
+  "http_status": 200,
+  "policy_kind": "terms_of_service",
+  "policy_label": "Reddit User Agreement",
+  "policy_region": null,
+  "sha256": "3858be0490876c43d264ebc21b86154aa1b3f1b24a5943d757ad3335d45fa808",
+  "snapshot_date": "2026-12-09",
+  "source": "live",
+  "text_length": 47183,
+  "url": "https://www.redditinc.com/policies/user-agreement"
+}

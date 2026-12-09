@@ -1,0 +1,15 @@
+{
+  "byte_length": 180437,
+  "company_slug": "x",
+  "content_type": "text/html; charset=utf-8",
+  "fetched_at": "2026-12-09T19:51:00.240959+00:00",
+  "http_status": 200,
+  "policy_kind": "privacy_policy",
+  "policy_label": "xAI (Grok) Privacy Policy",
+  "policy_region": "xAI",
+  "sha256": "4f06d07242b771ad207016044601a3923a42ec12801675146c9059cc587db245",
+  "snapshot_date": "2026-12-09",
+  "source": "live",
+  "text_length": 25935,
+  "url": "https://x.ai/legal/privacy-policy"
+}

@@ -1,0 +1,58 @@
+{
+  "added_paragraphs": [
+    "This includes identifying and addressing illegal activity, such as activity involving child sexual abuse material."
+  ],
+  "company_name": "Google",
+  "company_slug": "google",
+  "date": "2026-12-10",
+  "from_date": "2026-12-09",
+  "id": "google-privacy_policy-2026-12-09-2026-12-10",
+  "llm_summary": null,
+  "modified_paragraphs": [
+    {
+      "after": "In some circumstances, Google also collects information about you from publicly accessible sources. For example, if your name appears in your local newspaper, Google\u2019s Search engine may index that article and display it to other people if they search for your name. We may also collect information about you from trusted partners, such as directory services who provide us with business information to be displayed on Google\u2019s services, marketing partners who provide us with information about potential customers of our business services, and security partners who provide us with information to protect against abuse. We also receive information from partners to provide advertising and research services on their behalf. We may also receive certain information, such as your general age range, about you from third parties to help us provide age-appropriate experiences.",
+      "before": "In some circumstances, Google also collects information about you from publicly accessible sources. For example, if your name appears in your local newspaper, Google\u2019s Search engine may index that article and display it to other people if they search for your name. We may also collect information about you from trusted partners, such as directory services who provide us with business information to be displayed on Google\u2019s services, marketing partners who provide us with information about potential customers of our business services, and security partners who provide us with information to protect against abuse. We also receive information from partners to provide advertising and research services on their behalf."
+    },
+    {
+      "after": "We also use your information to ensure our services are working as intended, such as tracking outages or troubleshooting issues that you report to us. And we use your information to make improvements to our services \u2014 for example, understanding which search terms are most frequently misspelled helps us improve spell-check features used across our services. Where possible, we anonymize your information before using it for these purposes.",
+      "before": "We also use your information to ensure our services are working as intended, such as tracking outages or troubleshooting issues that you report to us. And we use your information to make improvements to our services \u2014 for example, understanding which search terms are most frequently misspelled helps us improve spell-check features used across our services."
+    },
+    {
+      "after": "We\u2019ll share personal information outside of Google when we have your consent. For example, if you use Google Home to make a reservation through a booking service, we\u2019ll get your permission before sharing your name or phone number with the restaurant. Or if you direct us to, we\u2019ll share information with partners on certain YouTube content to support content providers and improve the relevance of advertising. We provide you with controls to review and manage third party apps and sites you have given access to data in your Google Account. We\u2019ll ask for your explicit consent to share any sensitive personal information.",
+      "before": "We\u2019ll share personal information outside of Google when we have your consent. For example, if you use Google Home to make a reservation through a booking service, we\u2019ll get your permission before sharing your name or phone number with the restaurant. We also provide you with controls to review and manage third party apps and sites you have given access to data in your Google Account. We\u2019ll ask for your explicit consent to share any sensitive personal information."
+    },
+    {
+      "after": "- Protect against harm to the rights, property or safety of Google, our users (including taking measures to ensure age-appropriate experiences), or the public.",
+      "before": "- Protect against harm to the rights, property or safety of Google, our users, or the public."
+    },
+    {
+      "after": "Internet, network, and other activity information such as your search terms; views and interactions with content and ads; Chrome browsing history you\u2019ve synced with your Google Account; information about the interaction of your apps, browsers, and devices with our services (like IP address, crash reports, and system activity or other unique identifiers); and activity on third-party sites and apps that use our services. You can review and control activity data stored in your Google Account in My Activity.",
+      "before": "Internet, network, and other activity information such as your search terms; views and interactions with content and ads; Chrome browsing history you\u2019ve synced with your Google Account; information about the interaction of your apps, browsers, and devices with our services (like IP address, crash reports, and system activity); and activity on third-party sites and apps that use our services. You can review and control activity data stored in your Google Account in My Activity."
+    },
+    {
+      "after": "Third parties with your consent, such as services that integrate with Google\u2019s services, or for advertising on certain YouTube content where you direct us. You can review and manage third party apps and sites with access to data in your Google Account. See more details about when Google shares your information.",
+      "before": "Third parties with your consent, such as services that integrate with Google\u2019s services. You can review and manage third party apps and sites with access to data in your Google Account. See more details about when Google shares your information."
+    },
+    {
+      "after": "Like other technology and communications companies, Google regularly receives requests from governments and courts around the world to disclose user data. Respect for the privacy and security of data you store with Google underpins our approach to complying with these legal requests. For more information about how Google responds to such requests, see our data disclosure policies.",
+      "before": "Like other technology and communications companies, Google regularly receives requests from governments and courts around the world to disclose user data. Respect for the privacy and security of data you store with Google underpins our approach to complying with these legal requests. Our legal team reviews each and every request, regardless of type, and we frequently push back when a request appears to be overly broad or doesn\u2019t follow the correct process. Learn more in our Transparency Report."
+    }
+  ],
+  "policy_kind": "privacy_policy",
+  "policy_label": "Google Privacy Policy",
+  "removed_paragraphs": [],
+  "score": 5,
+  "score_breakdown": {
+    "add_only": 0,
+    "content": 3,
+    "heading_keyword": 0,
+    "tags": 2,
+    "total": 5
+  },
+  "source_type": "policy",
+  "tags": [
+    "third-party-sharing"
+  ],
+  "to_date": "2026-12-10",
+  "url": "https://policies.google.com/privacy"
+}

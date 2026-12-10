@@ -1,0 +1,50 @@
+{
+  "added_paragraphs": [],
+  "company_name": "Anthropic",
+  "company_slug": "anthropic",
+  "date": "2026-12-10",
+  "from_date": "2026-12-09",
+  "id": "anthropic-privacy_policy-2026-12-09-2026-12-10",
+  "llm_summary": null,
+  "modified_paragraphs": [
+    {
+      "after": "- Identity and Contact Data: Anthropic collects identifiers, including your name, email address, and phone number when you sign up for an Anthropic account, or to receive information on our Services. We may also collect or generate indirect identifiers (e.g., \u201cUSER12345\u201d). Some of our Services may also allow you to create a username, upload a profile picture, or share other information as part of a profile, which may be visible to other users or the public depending on the Service and your settings.",
+      "before": "- Identity and Contact Data: Anthropic collects identifiers, including your name, email address, and phone number when you sign up for an Anthropic account, or to receive information on our Services. We may also collect or generate indirect identifiers (e.g., \u201cUSER12345\u201d)."
+    },
+    {
+      "after": "- Inputs and Outputs: You are able to interact with our Services in a variety of formats, including but not limited to chat, coding, agentic sessions (where Claude performs multi-step tasks or takes actions on your behalf), and connected services. The content you submit to the Services through these interactions, including via third-party applications, services, and content you choose to upload, integrate or interact with using our Services, are your \u201cInputs\u201d. Inputs generate responses and actions (\u201cOutputs\u201d). If you include personal data or reference external content in your Inputs, we will collect that information and it may be reproduced in your Outputs. Depending on the permissions you grant Claude, some Outputs may result in actions with effects outside the Services, such as sending communications, modifying files, or interacting with third-party services on your behalf. If you interact with audio features, such as dictation, your speech is converted to a text Input. By default, we don\u2019t keep your audio and delete the recording after converting the speech to text. You can choose to share the audio recordings and voice chat data from your dictation sessions with Anthropic to improve Anthropic AI models. Audio sharing is off unless you turn it on.",
+      "before": "- Inputs and Outputs: You are able to interact with our Services in a variety of formats, including but not limited to chat, coding, agentic sessions (where Claude performs multi-step tasks or takes actions on your behalf), and connected services. The content you submit to the Services through these interactions, including via third-party applications, services, and content you choose to upload, integrate or interact with using our Services, are your \u201cInputs\u201d. Inputs generate responses and actions (\u201cOutputs\u201d). If you include personal data or reference external content in your Inputs, we will collect that information and it may be reproduced in your Outputs. Depending on the permissions you grant Claude, some Outputs may result in actions with effects outside the Services, such as sending communications, modifying files, or interacting with third-party services on your behalf."
+    },
+    {
+      "after": "When you provide Inputs\u2014including by uploading files, granting Claude access to third-party services, sharing audio, or enabling Claude to retrieve or act on information\u2014you are responsible for ensuring you have the necessary rights, permissions, or authority to do so.",
+      "before": "When you provide Inputs\u2014including by uploading files, granting Claude access to third-party services, or instructing Claude to retrieve or act on information\u2014you are responsible for ensuring you have the necessary rights, permissions, or authority to do so."
+    },
+    {
+      "after": "We may use your Inputs and Outputs to train and improve Anthropic AI models, unless you opt out through your account settings. Even if you opt-out, we will use Inputs and Outputs for model improvement when: (i) your conversations or account are flagged for safety review to improve our ability to detect harmful content, enforce our policies, or advance AI safety research, or (ii) you've explicitly reported the materials to us (for example via our feedback mechanisms). We may use automated systems, including AI models, to review activity across your conversations and account for potential harm.",
+      "before": "We may use your Inputs and Outputs to train and improve Anthropic AI models, unless you opt out through your account settings. Even if you opt-out, we will use Inputs and Outputs for model improvement when: (i) your conversations are flagged for safety review to improve our ability to detect harmful content, enforce our policies, or advance AI safety research, or (ii) you've explicitly reported the materials to us (for example via our feedback mechanisms)."
+    },
+    {
+      "after": "- Claude may retrieve content and data from Third-Party Services you connect or interact with. This data becomes part of your Inputs.",
+      "before": "- Claude may retrieve content and data from Third-Party Services you interact with. This data becomes part of your Inputs."
+    }
+  ],
+  "policy_kind": "privacy_policy",
+  "policy_label": "Anthropic Privacy Policy",
+  "removed_paragraphs": [],
+  "score": 9,
+  "score_breakdown": {
+    "add_only": 0,
+    "content": 3,
+    "heading_keyword": 0,
+    "tags": 6,
+    "total": 9
+  },
+  "source_type": "policy",
+  "tags": [
+    "ai-training-expansion",
+    "third-party-sharing",
+    "opt-out-mechanism"
+  ],
+  "to_date": "2026-12-10",
+  "url": "https://www.anthropic.com/legal/privacy"
+}

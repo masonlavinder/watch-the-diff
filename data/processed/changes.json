@@ -1,6 +1,46 @@
 {
   "changes": [
     {
+      "added_count": 1,
+      "company_name": "Google",
+      "company_slug": "google",
+      "date": "2026-12-10",
+      "from_date": "2026-12-09",
+      "id": "google-privacy_policy-2026-12-09-2026-12-10",
+      "modified_count": 7,
+      "policy_kind": "privacy_policy",
+      "policy_label": "Google Privacy Policy",
+      "removed_count": 0,
+      "score": 5,
+      "source_type": "policy",
+      "tags": [
+        "third-party-sharing"
+      ],
+      "to_date": "2026-12-10",
+      "url": "https://policies.google.com/privacy"
+    },
+    {
+      "added_count": 0,
+      "company_name": "Anthropic",
+      "company_slug": "anthropic",
+      "date": "2026-12-10",
+      "from_date": "2026-12-09",
+      "id": "anthropic-privacy_policy-2026-12-09-2026-12-10",
+      "modified_count": 5,
+      "policy_kind": "privacy_policy",
+      "policy_label": "Anthropic Privacy Policy",
+      "removed_count": 0,
+      "score": 9,
+      "source_type": "policy",
+      "tags": [
+        "ai-training-expansion",
+        "third-party-sharing",
+        "opt-out-mechanism"
+      ],
+      "to_date": "2026-12-10",
+      "url": "https://www.anthropic.com/legal/privacy"
+    },
+    {
       "added_count": 0,
       "company_name": "OpenAI",
       "company_slug": "openai",
@@ -5688,5 +5728,5 @@
       "url": "https://www.anthropic.com/legal/consumer-terms"
     }
   ],
-  "generated_at": "2026-12-09T20:10:57.606755+00:00"
+  "generated_at": "2026-12-10T22:03:13.903708+00:00"
 }

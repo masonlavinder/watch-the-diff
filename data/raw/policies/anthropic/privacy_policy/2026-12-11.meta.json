@@ -1,0 +1,15 @@
+{
+  "byte_length": 1228399,
+  "company_slug": "anthropic",
+  "content_type": "text/html; charset=utf-8",
+  "fetched_at": "2026-12-11T22:45:08.591125+00:00",
+  "http_status": 200,
+  "policy_kind": "privacy_policy",
+  "policy_label": "Anthropic Privacy Policy",
+  "policy_region": null,
+  "sha256": "a8bea425adb91bedf0dd3f465f4decc401ab2b2fd933ccb71f70a49189263e0f",
+  "snapshot_date": "2026-12-11",
+  "source": "live",
+  "text_length": 34962,
+  "url": "https://www.anthropic.com/legal/privacy"
+}

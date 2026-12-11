@@ -2,6 +2,45 @@
   "changes": [
     {
       "added_count": 1,
+      "company_name": "Netflix",
+      "company_slug": "netflix",
+      "date": "2026-12-11",
+      "from_date": "2026-12-10",
+      "id": "netflix-privacy_policy-2026-12-10-2026-12-11",
+      "modified_count": 8,
+      "policy_kind": "privacy_policy",
+      "policy_label": "Netflix Privacy Statement",
+      "removed_count": 47,
+      "score": 8,
+      "source_type": "policy",
+      "tags": [
+        "third-party-sharing",
+        "opt-out-mechanism"
+      ],
+      "to_date": "2026-12-11",
+      "url": "https://help.netflix.com/legal/privacy"
+    },
+    {
+      "added_count": 1,
+      "company_name": "Anthropic",
+      "company_slug": "anthropic",
+      "date": "2026-12-11",
+      "from_date": "2026-12-10",
+      "id": "anthropic-terms_of_service-2026-12-10-2026-12-11",
+      "modified_count": 14,
+      "policy_kind": "terms_of_service",
+      "policy_label": "Anthropic Consumer Terms",
+      "removed_count": 6,
+      "score": 5,
+      "source_type": "policy",
+      "tags": [
+        "third-party-sharing"
+      ],
+      "to_date": "2026-12-11",
+      "url": "https://www.anthropic.com/legal/consumer-terms"
+    },
+    {
+      "added_count": 1,
       "company_name": "Google",
       "company_slug": "google",
       "date": "2026-12-10",
@@ -4723,6 +4762,6 @@
       "url": "https://www.anthropic.com/legal/consumer-terms"
     }
   ],
-  "generated_at": "2026-12-10T22:03:13.903708+00:00",
+  "generated_at": "2026-12-11T23:02:39.088802+00:00",
   "threshold": 4
 }

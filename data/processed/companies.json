@@ -74,23 +74,24 @@
     },
     {
       "homepage_url": "https://www.anthropic.com/",
-      "latest_snapshot_date": "2026-12-11",
+      "latest_snapshot_date": "2026-12-12",
       "name": "Anthropic",
       "policies": [
         {
           "label": "Anthropic Privacy Policy",
-          "latest_snapshot_date": "2026-12-11",
+          "latest_snapshot_date": "2026-12-12",
           "policy_id": "privacy_policy",
           "url": "https://www.anthropic.com/legal/privacy"
         },
         {
           "label": "Anthropic Consumer Terms",
-          "latest_snapshot_date": "2026-12-11",
+          "latest_snapshot_date": "2026-12-12",
           "policy_id": "terms_of_service",
           "url": "https://www.anthropic.com/legal/consumer-terms"
         }
       ],
       "recent_change_ids": [
+        "anthropic-terms_of_service-2026-12-11-2026-12-12",
         "anthropic-terms_of_service-2026-12-10-2026-12-11",
         "anthropic-privacy_policy-2026-12-09-2026-12-10",
         "anthropic-privacy_policy-2026-10-20-2026-10-21",
@@ -99,34 +100,34 @@
         "anthropic-privacy_policy-2026-06-08-2026-06-09",
         "anthropic-terms_of_service-2026-04-02-2026-05-13",
         "anthropic-terms_of_service-2026-02-03-2026-03-03",
-        "anthropic-terms_of_service-2026-01-01-2026-02-03",
-        "anthropic-privacy_policy-2026-01-01-2026-02-03"
+        "anthropic-terms_of_service-2026-01-01-2026-02-03"
       ],
       "sec_cik": null,
       "slug": "anthropic",
       "stock_url": null,
       "ticker": null,
-      "total_changes": 35
+      "total_changes": 36
     },
     {
       "homepage_url": "https://about.google/",
-      "latest_snapshot_date": "2026-12-11",
+      "latest_snapshot_date": "2026-12-12",
       "name": "Google",
       "policies": [
         {
           "label": "Google Generative AI Additional Terms",
-          "latest_snapshot_date": "2026-12-11",
+          "latest_snapshot_date": "2026-12-12",
           "policy_id": "ai_terms",
           "url": "https://policies.google.com/terms/generative-ai"
         },
         {
           "label": "Google Privacy Policy",
-          "latest_snapshot_date": "2026-12-11",
+          "latest_snapshot_date": "2026-12-12",
           "policy_id": "privacy_policy",
           "url": "https://policies.google.com/privacy"
         }
       ],
       "recent_change_ids": [
+        "google-privacy_policy-2026-12-11-2026-12-12",
         "google-privacy_policy-2026-12-10-2026-12-11",
         "google-privacy_policy-2026-12-09-2026-12-10",
         "google-privacy_policy-2026-11-29-2026-11-30",
@@ -135,29 +136,28 @@
         "google-privacy_policy-2026-05-26-2026-05-27",
         "google-privacy_policy-2026-04-01-2026-04-19",
         "google-privacy_policy-2026-01-01-2026-02-01",
-        "google-privacy_policy-2025-12-01-2026-01-01",
-        "google-privacy_policy-2025-10-01-2025-11-01"
+        "google-privacy_policy-2025-12-01-2026-01-01"
       ],
       "sec_cik": "0001652044",
       "slug": "google",
       "stock_url": "https://finance.yahoo.com/quote/GOOGL",
       "ticker": "GOOGL",
-      "total_changes": 17
+      "total_changes": 18
     },
     {
       "homepage_url": "https://www.microsoft.com/about",
-      "latest_snapshot_date": "2026-12-11",
+      "latest_snapshot_date": "2026-12-12",
       "name": "Microsoft",
       "policies": [
         {
           "label": "Microsoft Privacy Statement",
-          "latest_snapshot_date": "2026-12-11",
+          "latest_snapshot_date": "2026-12-12",
           "policy_id": "privacy_policy",
           "url": "https://privacy.microsoft.com/en-us/privacystatement"
         },
         {
           "label": "Microsoft Services Agreement",
-          "latest_snapshot_date": "2026-12-11",
+          "latest_snapshot_date": "2026-12-12",
           "policy_id": "terms_of_service",
           "url": "https://www.microsoft.com/en-us/servicesagreement"
         }
@@ -205,7 +205,7 @@
     },
     {
       "homepage_url": "https://www.aboutamazon.com/",
-      "latest_snapshot_date": "2026-12-11",
+      "latest_snapshot_date": "2026-12-12",
       "name": "Amazon",
       "policies": [
         {
@@ -216,7 +216,7 @@
         },
         {
           "label": "AWS Privacy Notice",
-          "latest_snapshot_date": "2026-12-11",
+          "latest_snapshot_date": "2026-12-12",
           "policy_id": "privacy_policy-aws",
           "url": "https://aws.amazon.com/privacy/"
         }
@@ -310,7 +310,7 @@
     },
     {
       "homepage_url": "https://x.com/",
-      "latest_snapshot_date": "2026-12-11",
+      "latest_snapshot_date": "2026-12-12",
       "name": "X",
       "policies": [
         {
@@ -321,12 +321,13 @@
         },
         {
           "label": "xAI (Grok) Privacy Policy",
-          "latest_snapshot_date": "2026-12-11",
+          "latest_snapshot_date": "2026-12-12",
           "policy_id": "privacy_policy-xai",
           "url": "https://x.ai/legal/privacy-policy"
         }
       ],
       "recent_change_ids": [
+        "x-privacy_policy-xai-2026-12-11-2026-12-12",
         "x-privacy_policy-xai-2026-11-30-2026-12-02",
         "x-privacy_policy-xai-2026-04-03-2026-11-17",
         "x-privacy_policy-xai-2026-03-01-2026-04-03",
@@ -335,14 +336,13 @@
         "x-privacy_policy-xai-2025-04-01-2025-05-01",
         "x-privacy_policy-xai-2025-03-04-2025-04-01",
         "x-privacy_policy-xai-2025-02-06-2025-03-04",
-        "x-privacy_policy-xai-2025-01-03-2025-02-06",
-        "x-privacy_policy-xai-2024-12-09-2025-01-03"
+        "x-privacy_policy-xai-2025-01-03-2025-02-06"
       ],
       "sec_cik": null,
       "slug": "x",
       "stock_url": null,
       "ticker": null,
-      "total_changes": 13
+      "total_changes": 14
     },
     {
       "homepage_url": "https://about.linkedin.com/",
@@ -371,18 +371,18 @@
     },
     {
       "homepage_url": "https://www.tiktok.com/",
-      "latest_snapshot_date": "2026-12-11",
+      "latest_snapshot_date": "2026-12-12",
       "name": "TikTok",
       "policies": [
         {
           "label": "TikTok Privacy Policy (ROW)",
-          "latest_snapshot_date": "2026-12-11",
+          "latest_snapshot_date": "2026-12-12",
           "policy_id": "privacy_policy-row",
           "url": "https://www.tiktok.com/legal/page/row/privacy-policy/en"
         },
         {
           "label": "TikTok Privacy Policy (US)",
-          "latest_snapshot_date": "2026-12-10",
+          "latest_snapshot_date": "2026-12-12",
           "policy_id": "privacy_policy-us",
           "url": "https://www.tiktok.com/legal/page/us/privacy-policy/en"
         }
@@ -407,12 +407,12 @@
     },
     {
       "homepage_url": "https://snap.com/",
-      "latest_snapshot_date": "2026-12-11",
+      "latest_snapshot_date": "2026-12-12",
       "name": "Snap",
       "policies": [
         {
           "label": "Snap Privacy Policy",
-          "latest_snapshot_date": "2026-12-11",
+          "latest_snapshot_date": "2026-12-12",
           "policy_id": "privacy_policy",
           "url": "https://values.snap.com/privacy/privacy-policy"
         }
@@ -431,12 +431,12 @@
     },
     {
       "homepage_url": "https://www.spotify.com/",
-      "latest_snapshot_date": "2026-12-11",
+      "latest_snapshot_date": "2026-12-12",
       "name": "Spotify",
       "policies": [
         {
           "label": "Spotify Privacy Policy",
-          "latest_snapshot_date": "2026-12-11",
+          "latest_snapshot_date": "2026-12-12",
           "policy_id": "privacy_policy-us",
           "url": "https://www.spotify.com/us/legal/privacy-policy/"
         }
@@ -461,17 +461,18 @@
     },
     {
       "homepage_url": "https://www.netflix.com/",
-      "latest_snapshot_date": "2026-12-11",
+      "latest_snapshot_date": "2026-12-12",
       "name": "Netflix",
       "policies": [
         {
           "label": "Netflix Privacy Statement",
-          "latest_snapshot_date": "2026-12-11",
+          "latest_snapshot_date": "2026-12-12",
           "policy_id": "privacy_policy",
           "url": "https://help.netflix.com/legal/privacy"
         }
       ],
       "recent_change_ids": [
+        "netflix-privacy_policy-2026-12-11-2026-12-12",
         "netflix-privacy_policy-2026-12-10-2026-12-11",
         "netflix-privacy_policy-2026-04-22-2026-04-23",
         "netflix-privacy_policy-2026-03-01-2026-04-22",
@@ -480,14 +481,13 @@
         "netflix-privacy_policy-2025-04-01-2025-05-01",
         "netflix-privacy_policy-2024-12-01-2025-01-02",
         "netflix-privacy_policy-2024-10-01-2024-11-01",
-        "netflix-privacy_policy-2024-08-03-2024-09-01",
-        "netflix-privacy_policy-2024-07-09-2024-08-03"
+        "netflix-privacy_policy-2024-08-03-2024-09-01"
       ],
       "sec_cik": "0001065280",
       "slug": "netflix",
       "stock_url": "https://finance.yahoo.com/quote/NFLX",
       "ticker": "NFLX",
-      "total_changes": 11
+      "total_changes": 12
     },
     {
       "homepage_url": "https://www.pinterest.com/",
@@ -518,12 +518,12 @@
     },
     {
       "homepage_url": "https://www.samsung.com/",
-      "latest_snapshot_date": "2026-12-11",
+      "latest_snapshot_date": "2026-12-12",
       "name": "Samsung",
       "policies": [
         {
           "label": "Samsung Privacy Policy (US)",
-          "latest_snapshot_date": "2026-12-11",
+          "latest_snapshot_date": "2026-12-12",
           "policy_id": "privacy_policy-us",
           "url": "https://www.samsung.com/us/account/privacy-policy/"
         }
@@ -544,12 +544,12 @@
     },
     {
       "homepage_url": "https://discord.com/",
-      "latest_snapshot_date": "2026-12-11",
+      "latest_snapshot_date": "2026-12-12",
       "name": "Discord",
       "policies": [
         {
           "label": "Discord Privacy Policy",
-          "latest_snapshot_date": "2026-12-11",
+          "latest_snapshot_date": "2026-12-12",
           "policy_id": "privacy_policy",
           "url": "https://discord.com/privacy"
         }
@@ -570,12 +570,12 @@
     },
     {
       "homepage_url": "https://www.uber.com/",
-      "latest_snapshot_date": "2026-12-11",
+      "latest_snapshot_date": "2026-12-12",
       "name": "Uber",
       "policies": [
         {
           "label": "Uber Privacy Notice",
-          "latest_snapshot_date": "2026-12-11",
+          "latest_snapshot_date": "2026-12-12",
           "policy_id": "privacy_policy",
           "url": "https://privacy.uber.com/policy/"
         }
@@ -628,5 +628,5 @@
       "total_changes": 79
     }
   ],
-  "generated_at": "2026-12-11T23:02:39.088802+00:00"
+  "generated_at": "2026-12-12T21:42:20.413661+00:00"
 }

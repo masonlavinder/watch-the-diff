@@ -1,0 +1,46 @@
+{
+  "added_paragraphs": [
+    "If advertising (Targeting) and analytics (Performance) cookies are both on for grok.com and you then download the Grok Bot desktop app there, we may share the visitor identifier that grok.com stores in your browser with Anysphere, as described in section 4.",
+    "- To Anysphere: If advertising (Targeting) and analytics (Performance) cookies are both on for grok.com and you then download the Grok Bot desktop app there, we may share the visitor identifier that grok.com stores in your browser with Anysphere, which operates the app\u2019s sign-in on cursor.com, so that we and Anysphere can measure which visits and ads lead to Grok Bot downloads and sign-ins to the app. Depending on where you are located, these cookies are on only after you accept them, or are on until you turn them off. You can turn them off at any time in your cookie settings (see our Cookie Policy), and we then stop sharing the identifier in this way. We also do not share the identifier in this way if your browser sends a \"Do Not Track\" or Global Privacy Control signal (see section 9). Anysphere\u2019s privacy policy applies to its handling of the identifier. To ask about, access, or delete this information, you can contact us as described in section 12 or contact Anysphere as described in its privacy policy.",
+    "Where a visitor identifier is shared with Anysphere as described in section 4, Anysphere may keep it in a cookie on cursor.com for up to 7 days. If you sign in to the Grok Bot desktop app in that time, Anysphere may record the identifier against the account you sign in with; Anysphere\u2019s privacy policy applies to how long it keeps that record. Turning the advertising or analytics cookies off on grok.com stops further sharing as described in section 4. It does not remove an identifier that has already been shared: the cookie on cursor.com remains for up to 7 days, Anysphere may still record the identifier if you sign in to the app in that time, and a record that has already been made is not removed. To stop Anysphere using the identifier on cursor.com, turn off Performance or Targeting cookies there, or have your browser send a \"Do Not Track\" or Global Privacy Control signal."
+  ],
+  "company_name": "X",
+  "company_slug": "x",
+  "date": "2026-12-12",
+  "from_date": "2026-12-11",
+  "id": "x-privacy_policy-xai-2026-12-11-2026-12-12",
+  "llm_summary": null,
+  "modified_paragraphs": [
+    {
+      "after": "Last Updated: December 11, 2026 (previous version)",
+      "before": "Last Updated: October 27, 2026 (previous version)"
+    },
+    {
+      "after": "- How we may disclose it: To our contracted service providers; in connection with business transfers, for legal purposes; to our related companies; and to Anysphere, Inc. (\u201cAnysphere\u201d) as described in section 4.",
+      "before": "- How we may disclose it: To our contracted service providers; in connection with business transfers, for legal purposes; and to our related companies."
+    },
+    {
+      "after": "Do Not Track and Global Privacy Control: Please note that because the effect of \"Do Not Track\" signals remains unclear, and because there continues to be no consistent industry understanding of how to respond to such a signal, we do not commit to changing our privacy practices in general when we detect a \"Do Not Track\" signal from your browser. When your browser sends a \"Do Not Track\" or Global Privacy Control signal, we do not share your visitor identifier with Anysphere in the way described in section 4.",
+      "before": "Do Not Track: Please note that because the effect of \"Do Not Track\" signals remains unclear, and because there continues to be no consistent industry understanding of how to respond to such a signal, we do not alter our privacy practices when we detect a \"Do Not Track\" signal from your browser."
+    }
+  ],
+  "policy_kind": "privacy_policy",
+  "policy_label": "xAI (Grok) Privacy Policy",
+  "removed_paragraphs": [],
+  "score": 9,
+  "score_breakdown": {
+    "add_only": 0,
+    "content": 3,
+    "heading_keyword": 0,
+    "tags": 6,
+    "total": 9
+  },
+  "source_type": "policy",
+  "tags": [
+    "data-retention-change",
+    "third-party-sharing",
+    "opt-out-mechanism"
+  ],
+  "to_date": "2026-12-12",
+  "url": "https://x.ai/legal/privacy-policy"
+}

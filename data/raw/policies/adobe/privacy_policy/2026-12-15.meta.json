@@ -1,0 +1,15 @@
+{
+  "byte_length": 82543,
+  "company_slug": "adobe",
+  "content_type": "text/html; charset=utf-8",
+  "fetched_at": "2026-12-15T00:11:32.405707+00:00",
+  "http_status": 200,
+  "policy_kind": "privacy_policy",
+  "policy_label": "Adobe Privacy Policy",
+  "policy_region": null,
+  "sha256": "d28b84858f9e8090a82c30217a3664ce7d6292a9d5067f720590a6d911a4a29b",
+  "snapshot_date": "2026-12-15",
+  "source": "live",
+  "text_length": 9257,
+  "url": "https://www.adobe.com/privacy/policy.html"
+}

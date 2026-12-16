@@ -1,0 +1,15 @@
+{
+  "byte_length": 516155,
+  "company_slug": "google",
+  "content_type": "text/html; charset=utf-8",
+  "fetched_at": "2026-12-16T01:49:39.685023+00:00",
+  "http_status": 200,
+  "policy_kind": "ai_terms",
+  "policy_label": "Google Generative AI Additional Terms",
+  "policy_region": null,
+  "sha256": "42d9d80f816d8f9a254ae013dc885cbfe2e7c5daae9e95c8f4f2cbaedae687b2",
+  "snapshot_date": "2026-12-16",
+  "source": "live",
+  "text_length": 2063,
+  "url": "https://policies.google.com/terms/generative-ai"
+}

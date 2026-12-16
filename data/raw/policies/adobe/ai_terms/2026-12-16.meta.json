@@ -1,0 +1,15 @@
+{
+  "byte_length": 29364,
+  "company_slug": "adobe",
+  "content_type": "text/html; charset=utf-8",
+  "fetched_at": "2026-12-16T01:49:47.578264+00:00",
+  "http_status": 200,
+  "policy_kind": "ai_terms",
+  "policy_label": "Adobe Generative AI User Guidelines",
+  "policy_region": null,
+  "sha256": "15411d8f32ce0bf32f3444ae500d0904b58dec1ff845e60f42854fec815b951d",
+  "snapshot_date": "2026-12-16",
+  "source": "live",
+  "text_length": 4637,
+  "url": "https://www.adobe.com/legal/licenses-terms/adobe-gen-ai-user-guidelines.html"
+}

@@ -1,6 +1,28 @@
 {
   "changes": [
     {
+      "added_count": 15,
+      "company_name": "Reddit",
+      "company_slug": "reddit",
+      "date": "2026-12-16",
+      "from_date": "2026-12-11",
+      "id": "reddit-terms_of_service-2026-12-11-2026-12-16",
+      "modified_count": 38,
+      "policy_kind": "terms_of_service",
+      "policy_label": "Reddit User Agreement",
+      "removed_count": 0,
+      "score": 10,
+      "source_type": "policy",
+      "tags": [
+        "ai-training-expansion",
+        "ai-training-restriction",
+        "third-party-sharing",
+        "regional-carveout"
+      ],
+      "to_date": "2026-12-16",
+      "url": "https://www.redditinc.com/policies/user-agreement"
+    },
+    {
       "added_count": 3,
       "company_name": "X",
       "company_slug": "x",
@@ -5869,5 +5891,5 @@
       "url": "https://www.anthropic.com/legal/consumer-terms"
     }
   ],
-  "generated_at": "2026-12-15T00:32:58.055999+00:00"
+  "generated_at": "2026-12-16T02:10:31.085936+00:00"
 }

@@ -1,0 +1,15 @@
+{
+  "byte_length": 305758,
+  "company_slug": "microsoft",
+  "content_type": "text/html; charset=utf-8",
+  "fetched_at": "2026-12-17T12:14:11.139549+00:00",
+  "http_status": 200,
+  "policy_kind": "terms_of_service",
+  "policy_label": "Microsoft Services Agreement",
+  "policy_region": null,
+  "sha256": "a19395aea062e408a5e266ed662b8f2a41f31faf30d8ef7f16a4039b48388701",
+  "snapshot_date": "2026-12-17",
+  "source": "live",
+  "text_length": 116112,
+  "url": "https://www.microsoft.com/en-us/servicesagreement"
+}

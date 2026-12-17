@@ -1,0 +1,15 @@
+{
+  "byte_length": 117972,
+  "company_slug": "discord",
+  "content_type": "text/html; charset=utf-8",
+  "fetched_at": "2026-12-17T12:14:25.774262+00:00",
+  "http_status": 200,
+  "policy_kind": "privacy_policy",
+  "policy_label": "Discord Privacy Policy",
+  "policy_region": null,
+  "sha256": "5a813861a68e922506f73bb78c535352e27b666c1bc4861cb3d5f760edb98267",
+  "snapshot_date": "2026-12-17",
+  "source": "live",
+  "text_length": 39046,
+  "url": "https://discord.com/privacy"
+}

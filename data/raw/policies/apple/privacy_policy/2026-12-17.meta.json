@@ -1,0 +1,15 @@
+{
+  "byte_length": 141210,
+  "company_slug": "apple",
+  "content_type": "text/html; charset=utf-8",
+  "fetched_at": "2026-12-17T12:14:14.847781+00:00",
+  "http_status": 200,
+  "policy_kind": "privacy_policy",
+  "policy_label": "Apple Privacy Policy",
+  "policy_region": null,
+  "sha256": "f9f6b57add5f6fedb815124ab2abc3ce20d11be3dfe350e8c50bcbebd163e84c",
+  "snapshot_date": "2026-12-17",
+  "source": "live",
+  "text_length": 27731,
+  "url": "https://www.apple.com/legal/privacy/en-ww/"
+}

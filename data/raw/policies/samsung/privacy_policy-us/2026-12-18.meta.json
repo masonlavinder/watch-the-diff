@@ -1,0 +1,15 @@
+{
+  "byte_length": 405697,
+  "company_slug": "samsung",
+  "content_type": "text/html; charset=UTF-8",
+  "fetched_at": "2026-12-18T11:53:13.315641+00:00",
+  "http_status": 200,
+  "policy_kind": "privacy_policy",
+  "policy_label": "Samsung Privacy Policy (US)",
+  "policy_region": "US",
+  "sha256": "631b70dfa87206851534dd94a947a6afe9a2bda5a3fa0d88f442e1ddb895e0c3",
+  "snapshot_date": "2026-12-18",
+  "source": "live",
+  "text_length": 28678,
+  "url": "https://www.samsung.com/us/account/privacy-policy/"
+}

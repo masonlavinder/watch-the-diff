@@ -1,0 +1,15 @@
+{
+  "byte_length": 1318705,
+  "company_slug": "uber",
+  "content_type": "text/html; charset=utf-8",
+  "fetched_at": "2026-12-20T11:29:53.968968+00:00",
+  "http_status": 200,
+  "policy_kind": "privacy_policy",
+  "policy_label": "Uber Privacy Notice",
+  "policy_region": null,
+  "sha256": "ab58abc1cae500b40ea71e8a551eaa716544479597dfea0cb83591324325d0de",
+  "snapshot_date": "2026-12-20",
+  "source": "live",
+  "text_length": 47930,
+  "url": "https://privacy.uber.com/policy/"
+}

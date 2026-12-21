@@ -1,0 +1,15 @@
+{
+  "byte_length": 405737,
+  "company_slug": "openai",
+  "content_type": "text/html; charset=utf-8",
+  "fetched_at": "2026-12-21T13:59:18.633536+00:00",
+  "http_status": 200,
+  "policy_kind": "terms_of_service",
+  "policy_label": "OpenAI Terms of Use",
+  "policy_region": null,
+  "sha256": "054205c6ac7cd8f7d74bd34d883d6d1ef373fdb2088679bf9c49e78f6225015b",
+  "snapshot_date": "2026-12-21",
+  "source": "live",
+  "text_length": 20082,
+  "url": "https://openai.com/policies/row-terms-of-use/"
+}

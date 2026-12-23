@@ -1,0 +1,15 @@
+{
+  "byte_length": 255582,
+  "company_slug": "tiktok",
+  "content_type": "text/html",
+  "fetched_at": "2026-12-23T12:59:00.540886+00:00",
+  "http_status": 200,
+  "policy_kind": "privacy_policy",
+  "policy_label": "TikTok Privacy Policy (US)",
+  "policy_region": "US",
+  "sha256": "61613e66f55fb1500c62b2af1d35a48bfd0f17252308e0df7103086fd84c5fff",
+  "snapshot_date": "2026-12-23",
+  "source": "live",
+  "text_length": 27801,
+  "url": "https://www.tiktok.com/legal/page/us/privacy-policy/en"
+}

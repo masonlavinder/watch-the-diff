@@ -1,0 +1,15 @@
+{
+  "byte_length": 350518,
+  "company_slug": "pinterest",
+  "content_type": "text/html; charset=utf-8",
+  "fetched_at": "2026-12-24T13:05:18.511883+00:00",
+  "http_status": 200,
+  "policy_kind": "privacy_policy",
+  "policy_label": "Pinterest Privacy Policy",
+  "policy_region": null,
+  "sha256": "08b3348ba4b47da409084c08508cf1f899ff2675bd6663751786aa7f320f54d7",
+  "snapshot_date": "2026-12-24",
+  "source": "live",
+  "text_length": 21434,
+  "url": "https://policy.pinterest.com/en/privacy-policy"
+}

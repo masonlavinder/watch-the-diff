@@ -1,0 +1,15 @@
+{
+  "byte_length": 372330,
+  "company_slug": "amazon",
+  "content_type": "text/html;charset=UTF-8",
+  "fetched_at": "2026-12-25T12:56:39.555757+00:00",
+  "http_status": 200,
+  "policy_kind": "privacy_policy",
+  "policy_label": "Amazon Privacy Notice",
+  "policy_region": null,
+  "sha256": "b6671f72dd3486eeec9d5048430ff80a333a16a94f91d6ccdb37afb8fd18da1d",
+  "snapshot_date": "2026-12-25",
+  "source": "live",
+  "text_length": 24350,
+  "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ"
+}

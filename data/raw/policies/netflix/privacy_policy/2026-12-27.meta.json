@@ -1,0 +1,15 @@
+{
+  "byte_length": 184767,
+  "company_slug": "netflix",
+  "content_type": "text/html;charset=UTF-8",
+  "fetched_at": "2026-12-27T12:31:01.092918+00:00",
+  "http_status": 200,
+  "policy_kind": "privacy_policy",
+  "policy_label": "Netflix Privacy Statement",
+  "policy_region": null,
+  "sha256": "eef92d75539bde479bb2299da2461e0091acd069bb52e5b1083c27856f3e7727",
+  "snapshot_date": "2026-12-27",
+  "source": "live",
+  "text_length": 69392,
+  "url": "https://help.netflix.com/legal/privacy"
+}

@@ -1,0 +1,15 @@
+{
+  "byte_length": 480072,
+  "company_slug": "openai",
+  "content_type": "text/html; charset=utf-8",
+  "fetched_at": "2026-12-28T15:21:26.161245+00:00",
+  "http_status": 200,
+  "policy_kind": "privacy_policy",
+  "policy_label": "OpenAI Privacy Policy",
+  "policy_region": null,
+  "sha256": "b8b05a8ce19c34c4375db3e77d47f844ed10eecc2dbf7c93691f29255019fc90",
+  "snapshot_date": "2026-12-28",
+  "source": "live",
+  "text_length": 22872,
+  "url": "https://openai.com/policies/row-privacy-policy/"
+}

@@ -1,0 +1,15 @@
+{
+  "byte_length": 447836,
+  "company_slug": "amazon",
+  "content_type": "text/html;charset=utf-8",
+  "fetched_at": "2026-12-29T14:24:36.148390+00:00",
+  "http_status": 200,
+  "policy_kind": "privacy_policy",
+  "policy_label": "AWS Privacy Notice",
+  "policy_region": "AWS",
+  "sha256": "f14ddfdacf97a877ca93ad934c54fb08d3a59ae880b7d95ed0268b3030fe0c4f",
+  "snapshot_date": "2026-12-29",
+  "source": "live",
+  "text_length": 47017,
+  "url": "https://aws.amazon.com/privacy/"
+}

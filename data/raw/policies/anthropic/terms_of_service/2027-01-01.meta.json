@@ -1,0 +1,15 @@
+{
+  "byte_length": 511630,
+  "company_slug": "anthropic",
+  "content_type": "text/html; charset=utf-8",
+  "fetched_at": "2027-01-01T14:21:26.107112+00:00",
+  "http_status": 200,
+  "policy_kind": "terms_of_service",
+  "policy_label": "Anthropic Consumer Terms",
+  "policy_region": null,
+  "sha256": "ee85b61a42a4932c7b55dfd94dc74dc59c530d5508eadc8c824f35ad3a67d71a",
+  "snapshot_date": "2027-01-01",
+  "source": "live",
+  "text_length": 28743,
+  "url": "https://www.anthropic.com/legal/consumer-terms"
+}

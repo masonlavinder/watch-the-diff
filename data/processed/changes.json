@@ -1,6 +1,23 @@
 {
   "changes": [
     {
+      "added_count": 2,
+      "company_name": "Amazon",
+      "company_slug": "amazon",
+      "date": "2027-01-01",
+      "from_date": "2026-12-31",
+      "id": "amazon-privacy_policy-2026-12-31-2027-01-01",
+      "modified_count": 2,
+      "policy_kind": "privacy_policy",
+      "policy_label": "Amazon Privacy Notice",
+      "removed_count": 8,
+      "score": 3,
+      "source_type": "policy",
+      "tags": [],
+      "to_date": "2027-01-01",
+      "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ"
+    },
+    {
       "added_count": 1,
       "company_name": "TikTok",
       "company_slug": "tiktok",
@@ -5910,5 +5927,5 @@
       "url": "https://www.anthropic.com/legal/consumer-terms"
     }
   ],
-  "generated_at": "2026-12-31T13:58:14.257017+00:00"
+  "generated_at": "2027-01-01T14:32:06.139565+00:00"
 }
